@@ -1,0 +1,39 @@
+body{
+    color: rgb(0, 0, 0);
+    background: #ffd1d1;
+    margin-left: 30%;
+    margin-right: -30%;
+    border:#221e1e;
+    border-width: 2px;
+}
+#addtask{
+    background-color: rgb(244, 116, 227);
+    
+}
+li{
+    line-height: 40px;
+}
+button{
+    background-color: rgb(234, 141, 249);
+    border-color: darkorchid;
+    border-width: 0px;
+    width:fit-content;
+    height: 25px;
+    border-radius: 5px;
+}
+input{
+    width: 200px;
+    height: 25px;
+    border-width: 0px;
+    border-radius: 5px;
+    padding-left: 10px;
+}
+#text1{
+    color: rgb(0, 0, 0);
+}
+#list{
+    line-height: 10px;
+}
+ul{
+    list-style-type: none;
+}
